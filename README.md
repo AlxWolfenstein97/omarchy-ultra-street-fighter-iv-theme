@@ -55,6 +55,25 @@ Coming back to it later? Pick **Ultra Street Fighter IV** in **Appearance > Them
 16 wallpapers come with the theme. Flip through them with
 **Appearance > Background**, or `omarchy theme bg next`.
 
+| # | Wallpaper |
+|---|---|
+| 0 | Ryu ties his headband |
+| 1 | Rolento in the jungle |
+| 2 | Poison and Makoto on a ship |
+| 3 | Hugo and Guy in the street |
+| 4 | Decapre in the lab |
+| 5 | Blanka and Abel in a factory |
+| 6 | Ryu's Hadoken hits Ken |
+| 7 | Dan and Fei Long, with a cocktail crowd watching |
+| 8 | Sagat and Balrog among dinosaurs |
+| 9 | Ibuki and Decapre at the skatepark |
+| a | Cody and Honda in the hangar |
+| b | Bison and Ken under lanterns |
+| c | The whole roster in ink |
+| d | Sagat in ink |
+| e | Chun-Li in ink, with a dragon |
+| last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent |
+
 Each wallpaper but the last starts with a short intro clip: the picture
 brightens in from dark and settles into place. The first one also has a calm
 loop, where the picture stays still while a few embers drift up.
@@ -65,8 +84,9 @@ with `omarchy theme bg intro disable`.
 **The last wall** is the same OMARCHY wordmark wall Omarchy's own stock themes
 ship as `omarchy.webp` (Catppuccin's, for example): Omarchy's `logo.svg` in
 `accent`, centered on `background`, at the same size and position. It's here
-for anyone who'd rather have plain colors that match the theme. It stays
-completely still: no intro, no loop.
+for anyone who'd rather have plain colors that match the theme. When you
+switch to it, a glance of light crosses the letters once, like on Omarchy's
+About screen. After that it stays completely still.
 
 ## There's more
 
@@ -190,7 +210,7 @@ palette of the Noctalia shell, where the itch to theme everything started.
 | `colors.toml` | The palette: the theme itself |
 | `keyboard.rgb` | Keyboard backlight color |
 | `backgrounds/` | Wallpapers |
-| `backgrounds/intros/` | One intro clip per wallpaper, named after it (all but the wordmark) |
+| `backgrounds/intros/` | One intro clip per wallpaper, named after it |
 | `backgrounds/loops/` | The looping clip for the first wallpaper |
 | `preview.png` | The picture in Omarchy's theme picker |
 | `icon.txt` / `logo.txt`, `about.txt` / `screensaver.txt` | About and screensaver text art |
