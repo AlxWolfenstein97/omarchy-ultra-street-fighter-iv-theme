@@ -72,6 +72,7 @@ Coming back to it later? Pick **Ultra Street Fighter IV** in **Appearance > Them
 | c | The whole roster in ink |
 | d | Sagat in ink |
 | e | Chun-Li in ink, with a dragon |
+| logo | `omarchy-styled.webp`: the OMARCHY wordmark on a golden brush stroke |
 | last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent |
 
 Each wallpaper but the last starts with a short intro clip: ink brush strokes
